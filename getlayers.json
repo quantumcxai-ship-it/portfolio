@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "brief": { "dimensionality": ["depth"], "mood": ["playful"], "tone": ["light"], "motionEnergy": ["lively"], "density": ["balanced"] },
+  "styleId": "gutter-style",
+  "tokens": { "gl-bg": "#ffffff", "gl-bg-alt": "#f1f1ef", "gl-ink": "#111111", "gl-accent": "#ff5a36", "gl-glow": "#ffade2", "gl-font-display": "'Schibsted Grotesk', system-ui, sans-serif", "gl-ease": "cubic-bezier(0.22, 1, 0.36, 1)" },
+  "placed": [ { "sectionId": "curve-reel", "slot": 0 } ],
+  "notes": "Reel cards are the four live sites; hovering one floods the field with that project's colour. No mono labels."
+}
